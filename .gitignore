@@ -1,0 +1,15 @@
+# .NET build artifacts
+**/bin/
+**/obj/
+
+# Test results
+**/TestResults/
+
+# Rider / VS / VS Code
+.vs/
+.idea/
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
